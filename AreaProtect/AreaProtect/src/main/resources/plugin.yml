@@ -1,0 +1,14 @@
+name: AreaProtect
+version: 1.0.0
+main: me.areaprotect.AreaProtect
+api-version: '1.21'
+commands:
+  areaprotect:
+    aliases: [ap]
+    usage: /areaprotect <create|delete|set|wand|list>
+    permission: areaprotect.admin
+permissions:
+  areaprotect.admin:
+    default: op
+  areaprotect.bypass:
+    default: op
